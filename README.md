@@ -2,7 +2,7 @@
 
 **``Analista de Infraestrutura``**
 
-Me chamo Pedro da Cunha, tenho 22 anos e sou natural do Rio Grande do Sul. Curso Engenharia de Computação na UniRitter e atuo como Analista de Infraestrutura na Union Network, consultoria que atende provedores de internet. No dia a dia trabalho com virtualização (Proxmox), servidores Linux, containers Docker, DNS, redes (OSPF/BGP) e monitoramento com Zabbix e Grafana. Aqui compartilho projetos de estudo, automação de infraestrutura, IoT e aplicações em Java/Spring
+Me chamo Pedro da Cunha e sou natural do Rio Grande do Sul. Curso Engenharia de Computação na UniRitter e atuo como Analista de Infraestrutura na Union Network, consultoria que atende provedores de internet. No dia a dia trabalho com virtualização (Proxmox), servidores Linux, containers Docker, DNS, redes (OSPF/BGP) e monitoramento com Zabbix e Grafana. Aqui compartilho projetos de estudo, automação de infraestrutura, IoT e aplicações em Java/Spring
 
 <p align="left">
     <a href = "mailto:pedro.cunhab@outlook.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?logo=microsoft-outlook&logoColor=white&style=for-the-badge" target="_blank"></a>
